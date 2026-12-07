@@ -1,0 +1,29 @@
+﻿Garo PC
+© 2026 GaroCoder (https://github.com/GaroCoder). Todos os direitos reservados.
+
+LICENÇA DE USO GRATUITO
+
+1. Você pode baixar, instalar e usar o Garo PC de graça, em quantos computadores quiser,
+   para uso pessoal ou profissional.
+
+2. Sem autorização por escrito do autor, não é permitido:
+   a) copiar, modificar, traduzir ou criar trabalhos derivados do Garo PC;
+   b) descompilar, desofuscar, desmontar ou fazer engenharia reversa do programa,
+      exceto quando a lei permitir expressamente;
+   c) redistribuir, vender, alugar ou publicar o Garo PC ou partes dele, inclusive com
+      outro nome, logo ou marca;
+   d) remover ou alterar avisos de autoria e direitos autorais.
+
+3. O nome "Garo PC", o logotipo e a identidade visual pertencem ao autor.
+
+4. O Garo PC é fornecido "como está", sem garantia de qualquer tipo. O autor não se
+   responsabiliza por danos decorrentes do uso. Todo ajuste do programa tem opção de
+   desfazer; use os ajustes da categoria "Avançado" por sua conta e risco.
+
+5. Componentes de terceiros mantêm as próprias licenças:
+   - LibreHardwareMonitorLib — Mozilla Public License 2.0 (código disponível em
+     https://github.com/LibreHardwareMonitor/LibreHardwareMonitor).
+   - PawnIO e PresentMon não fazem parte do Garo PC; quando escolhidos no instalador,
+     são baixados dos sites oficiais e seguem as licenças dos seus autores.
+
+Para pedidos de autorização: https://github.com/GaroCoder
