@@ -12,13 +12,63 @@ App para Windows 10/11 (x64), em português. Criado por **[GaroCoder](https://gi
 - **Inicialização:** liga e desliga o que abre com o Windows.
 - **Verificar arquivo:** analisa com o Microsoft Defender sem executar nada.
 
+**[⬇️ Baixar a versão mais recente](https://github.com/GaroCoder/GaroPC/releases/latest)**
+
+## Telas
+
+### Painel
+
+![Painel do Garo PC](assets/painel.png)
+
+A primeira tela. Mostra ao vivo:
+
+- **CPU:** uso e temperatura.
+- **GPU:** uso, VRAM, temperatura e energia.
+- **RAM:** quanto está livre.
+- **Disco:** o mais ativo no momento.
+
+Mais abaixo ficam:
+
+- **Diagnosticar meu PC:** lê o sistema e sugere o que melhorar, sem alterar nada.
+- **Plano de energia:** troca com um clique.
+- O gráfico dos últimos 60 segundos e os programas que mais pesam.
+
+### Sensores
+
+![Sensores do Garo PC](assets/sensores.png)
+
+Todos os sensores do PC numa lista com valor atual, mínimo, máximo e média:
+
+- temperaturas, clocks e energia;
+- ventoinhas e tensões;
+- uso de cada núcleo.
+
+Clique num sensor para ver o gráfico. Dá para buscar (Ctrl+F), exportar CSV e gravar log. O botão **Overlay no jogo** liga o FPS e as temperaturas por cima do jogo (Ctrl+Shift+O).
+
+> Esta captura foi feita com o Garo sem permissão de administrador, por isso a CPU aparece como **N/D**. No uso normal ele abre como administrador. Com o driver PawnIO instalado (vem junto), a temperatura, o clock e a energia da CPU aparecem aqui e no Painel.
+
+### Ajustes
+
+![Ajustes do Garo PC](assets/ajustes.png)
+
+Mais de 100 otimizações em caixinhas, divididas por categoria: Jogos, Desempenho, Privacidade, Interface e Avançado.
+
+- **Liga e desliga:** cada ajuste tem um interruptor.
+- **Botão (i):** explica o que muda e se precisa reiniciar.
+- **Seleção rápida:** perfis prontos (Jogos, Notebook, Privacidade) ou só os recomendados (⭐).
+- **Segurança:** antes de aplicar, o Garo guarda o valor anterior e pode criar um ponto de restauração. **Desfazer tudo** volta o PC como estava.
+
 ## Baixar e instalar
 
 1. Vá em **[Releases](https://github.com/GaroCoder/GaroPC/releases/latest)** e baixe `GaroPC-x.y.z-Setup.exe`.
-2. Abra o instalador e escolha se instala para todos os usuários ou só para você. O driver PawnIO (temperatura da CPU) e o PresentMon (FPS) oficiais já vêm junto, na pasta Ferramentas: nada é baixado à parte. O Garo usa o PresentMon direto e só abre o instalador do PawnIO se você clicar em "Instalar PawnIO" (Configurações).
-3. O Windows SmartScreen pode avisar, porque o instalador não tem assinatura digital paga: clique em **Mais informações › Executar assim mesmo**.
+2. Abra o instalador e escolha se instala para todos os usuários ou só para você.
+3. Deixe marcada a opção **"Instalar o driver de sensores PawnIO"**. Sem ela a temperatura da CPU não aparece. É o instalador oficial (assinado) que já vem junto: nada é baixado.
+4. O Windows SmartScreen pode avisar, porque o instalador não tem assinatura digital paga: clique em **Mais informações › Executar assim mesmo**.
 
-Prefere sem instalar? Baixe o `GaroPC-x.y.z-portatil.zip`, extraia e abra o `GaroPC.exe`. Não precisa do .NET.
+**Prefere sem instalar?** Baixe o `GaroPC-x.y.z-portatil.zip`, extraia e abra o `GaroPC.exe`. Não precisa do .NET.
+
+- Na versão portátil, o Painel avisa se o PawnIO não estiver instalado. Clique em **Instalar PawnIO** e confirme: ele já está na pasta `Ferramentas`.
+- O PresentMon (FPS) também vem junto e é usado direto.
 
 **Atualizações:** ao abrir, o Garo confere se há versão nova aqui no GitHub e pergunta se você quer atualizar. Ele baixa, confere o SHA-256 e instala sozinho. Dá para desligar em Configurações.
 
@@ -69,9 +119,13 @@ Para remover o app:
 - ZIP com senha, instaladores MSI e conteúdo acima dos limites (profundidade 3, 5.000 itens, 2 GB) aparecem como **Parcial**.
 - Componentes do Windows assinados por catálogo aparecem como "sem assinatura embutida".
 - O Windows cria no máximo um ponto de restauração a cada 24 horas. Se já existir um recente, o Garo avisa e segue com ele.
-- Temperatura da CPU: exige o Garo como administrador e o driver PawnIO (pawnio.eu). Sem isso o cartão mostra N/D; a zona térmica ACPI aparece na lista, mas não é a temperatura da CPU (num Ryzen a 47 °C ela marcou 16,9 °C). A da GPU funciona sem admin.
-- Overlay: aparece sobre jogos em janela ou tela cheia sem bordas; em tela cheia exclusiva o Windows pode escondê-lo. O FPS ao vivo exige admin e o PresentMon oficial.
--
+- Temperatura da CPU:
+  - Exige o Garo como administrador e o driver PawnIO, que vem junto. Sem isso o cartão mostra N/D.
+  - A zona térmica ACPI aparece na lista, mas não é a temperatura da CPU. Num Ryzen a 47 °C, ela marcou 16,9 °C.
+  - A temperatura da GPU funciona sem admin.
+- Overlay:
+  - Aparece sobre jogos em janela ou em tela cheia sem bordas. Em tela cheia exclusiva, o Windows pode escondê-lo.
+  - O FPS ao vivo exige admin e o PresentMon, que também vem junto.
 
 ## Licença
 
