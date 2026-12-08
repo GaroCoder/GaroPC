@@ -15,7 +15,7 @@ App para Windows 10/11 (x64), em português. Criado por **[GaroCoder](https://gi
 ## Baixar e instalar
 
 1. Vá em **[Releases](https://github.com/GaroCoder/GaroPC/releases/latest)** e baixe `GaroPC-x.y.z-Setup.exe`.
-2. Abra o instalador. Escolha se instala para todos os usuários ou só para você e, se quiser, marque o driver PawnIO (temperatura da CPU) e o PresentMon (FPS).
+2. Abra o instalador e escolha se instala para todos os usuários ou só para você. O driver PawnIO (temperatura da CPU) e o PresentMon (FPS) oficiais já vêm junto, na pasta Ferramentas: nada é baixado à parte. O Garo usa o PresentMon direto e só abre o instalador do PawnIO se você clicar em "Instalar PawnIO" (Configurações).
 3. O Windows SmartScreen pode avisar, porque o instalador não tem assinatura digital paga: clique em **Mais informações › Executar assim mesmo**.
 
 Prefere sem instalar? Baixe o `GaroPC-x.y.z-portatil.zip`, extraia e abra o `GaroPC.exe`. Não precisa do .NET.
